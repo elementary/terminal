@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2018-01-01 00:01+0000\n"
 "Last-Translator: awat (ئاوات ) <ali.aliyan1@gmail.com>\n"
 "Language-Team: Persian <https://weblate.elementary.io/projects/terminal/"
@@ -76,47 +76,47 @@ msgstr ""
 msgid "Process exited with errors"
 msgstr ""
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 #, fuzzy
 #| msgid "Fullscreen"
 msgid "Exit FullScreen"
 msgstr "تمام‌صفحه"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "پیدا کردن…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 #, fuzzy
 #| msgid "New Tab"
 msgid "New Tab…"
 msgstr "برگه جدید"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr ""
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "آیا واقعاً می‌خواهید این برگه را ببندید؟"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "بستن برگه"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr ""
 
@@ -412,7 +412,7 @@ msgstr "آیا واقعاً می‌خواهید از ترمینال خارج ش�
 msgid "Are you sure you want to reload this tab?"
 msgstr "آیا واقعاً می‌خواهید این برگه را ببندید؟"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Reload"
@@ -428,27 +428,27 @@ msgstr "برگه جدید"
 msgid "Closed Tabs"
 msgstr "بستن برگه"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close Other Tabs"
 msgstr "بستن برگه"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "بستن برگه"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 #, fuzzy
 #| msgid "New Window"
 msgid "Open in New Window"
 msgstr "پنجره جدید"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr ""
 

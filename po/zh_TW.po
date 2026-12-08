@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2026-08-03 20:01+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -70,41 +70,41 @@ msgstr "程序已完成"
 msgid "Process exited with errors"
 msgstr "程序錯誤地結束"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr "離開全螢幕"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "尋找…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 msgid "New Tab…"
 msgstr "新增分頁…"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "設定"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "您確定您想要關閉此分頁嗎？"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 msgid "Close tab"
 msgstr "關閉分頁"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr "您確定要在關閉視窗前關閉所有前景程序嗎？"
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr "關閉視窗"
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "隱藏搜尋列"
 
@@ -392,7 +392,7 @@ msgstr "您確定要重設終端機嗎？"
 msgid "Are you sure you want to reload this tab?"
 msgstr "您確定您想要重新載入此分頁嗎？"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "重新載入"
 
@@ -404,23 +404,23 @@ msgstr "新增分頁"
 msgid "Closed Tabs"
 msgstr "已關閉的分頁"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr "關閉右方的分頁"
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr "關閉其他分頁"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "關閉分頁"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr "在新視窗中開啟"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr "建立分頁副本"
 

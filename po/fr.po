@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2026-01-20 13:55+0000\n"
 "Last-Translator: Nathan <bonnemainsnathan@gmail.com>\n"
 "Language-Team: French <https://l10n.elementaryos.org/projects/terminal/"
@@ -70,31 +70,31 @@ msgstr "Processus terminé"
 msgid "Process exited with errors"
 msgstr "Le processus s'est arrêté avec des erreurs"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr "Quitter le plein écran"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "Rechercher…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 msgid "New Tab…"
 msgstr "Nouvel Onglet…"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "Voulez-vous vraiment fermer cet onglet ?"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 msgid "Close tab"
 msgstr "Fermer l'onglet"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
@@ -102,11 +102,11 @@ msgstr ""
 "Voulez-vous vraiment fermer tous les processus en cours avant de fermer "
 "cette fenêtre ?"
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr "Fermer la fenêtre"
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "Masquer la barre de recherche"
 
@@ -407,7 +407,7 @@ msgstr "Voulez-vous vraiment réinitialiser le terminal ?"
 msgid "Are you sure you want to reload this tab?"
 msgstr "Voulez-vous vraiment recharger cet onglet ?"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "Recharger"
 
@@ -419,23 +419,23 @@ msgstr "Nouvel Onglet"
 msgid "Closed Tabs"
 msgstr "Onglets fermés"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr "Fermer les onglets à droite"
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr "Fermer les autres onglets"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "Fermer l'onglet"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr "Ouvrir dans une nouvelle fenêtre"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr "Dupliquer l'onglet"
 

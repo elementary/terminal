@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2026-11-26 22:05+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/terminal/"
@@ -70,31 +70,31 @@ msgstr "Պրոցեսն ավարտվել է"
 msgid "Process exited with errors"
 msgstr "Պրոցեսն ավարտվել է սխալներով"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr "Դուրս գալ ամբողջ էկրանի ռեժիմից"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "Գտնել…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 msgid "New Tab…"
 msgstr "Նոր ներդիր…"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "Կարգավորումներ"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "Դուք համոզվա՞ծ եք, որ ցանկանում եք փակել այս ներդիրը։"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 msgid "Close tab"
 msgstr "Փակել ներդիրը"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
@@ -102,11 +102,11 @@ msgstr ""
 "Դուք համոզվա՞ծ եք, որ ցանկանում եք փակել առաջին պլանի բոլոր պրոցեսները "
 "նախքան պատուհանը փակելը։"
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr "Փակել պատուհանը"
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "Թաքցնել որոնման գոտին"
 
@@ -257,8 +257,8 @@ msgid ""
 "each part of the pasted text does before continuing."
 msgstr ""
 "Տերմինալում հրամաններ տեղադրելը կարող է վտանգավոր լինել։ Շարունակելուց առաջ "
-"համոզվեք, որ հասկանում եք, թե ինչ է անում տեղադրվող տեքստի յուրաքանչյուր մասը"
-"։"
+"համոզվեք, որ հասկանում եք, թե ինչ է անում տեղադրվող տեքստի յուրաքանչյուր "
+"մասը։"
 
 #: src/Dialogs/UnsafePasteDialog.vala:25
 msgid "Show paste protection warnings"
@@ -405,7 +405,7 @@ msgstr "Դուք համոզվա՞ծ եք, որ ցանկանում եք վերա�
 msgid "Are you sure you want to reload this tab?"
 msgstr "Դուք համոզվա՞ծ եք, որ ցանկանում եք վերաբեռնել այս ներդիրը։"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "Վերաբեռնել"
 
@@ -417,23 +417,23 @@ msgstr "Նոր ներդիր"
 msgid "Closed Tabs"
 msgstr "Փակված ներդիրներ"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr "Փակել աջ կողմի ներդիրները"
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr "Փակել մյուս ներդիրները"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "Փակել ներդիրը"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr "Բացել նոր պատուհանում"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr "Կրկնօրինակել ներդիրը"
 

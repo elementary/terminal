@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2025-02-17 14:44+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <https://l10n.elementary.io/projects/terminal/"
@@ -70,45 +70,45 @@ msgstr "Processo concluído"
 msgid "Process exited with errors"
 msgstr "Processo terminado com erros"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr "Sair de ecrã inteiro"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "Procurar…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 #, fuzzy
 #| msgid "New Tab"
 msgid "New Tab…"
 msgstr "Novo separador"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "Definições"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "Tem a certeza que quer fechar este separador?"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "Fechar separador"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "Esconder barra de localização"
 
@@ -403,7 +403,7 @@ msgstr "Tem a certeza de que pretende reiniciar o terminal?"
 msgid "Are you sure you want to reload this tab?"
 msgstr "Tem a certeza que quer recarregar este separador?"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "Recarregar"
 
@@ -415,23 +415,23 @@ msgstr "Novo separador"
 msgid "Closed Tabs"
 msgstr "Separadores fechados"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr "Fechar separadores à direita"
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr "Fechar outros separadores"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "Fechar separador"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr "Abrir numa nova janela"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr "Duplicar separador"
 
