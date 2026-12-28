@@ -54,6 +54,18 @@
   <update_contact>contact_AT_elementary.io</update_contact>
 
   <releases>
+    <release version="8.1.1" date="2026-12-07" urgency="medium">
+     <description>
+       <p>Other updates:</p>
+       <ul>
+         <li>Translation updates</li>
+       </ul>
+     </description>
+     <issues>
+       <issue url="https://github.com/elementary/terminal/issues/485">When a new window is opened, a non-root tab is initialized</issue>
+     </issues>
+    </release>
+
     <release version="8.1.0" date="2026-08-03" urgency="medium">
      <description>
        <p>New features:</p>

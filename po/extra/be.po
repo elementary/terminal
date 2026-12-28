@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2018-03-11 14:30-0700\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -37,86 +37,88 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:59 data/terminal.metainfo.xml.in:77
-#: data/terminal.metainfo.xml.in:148
+#: data/terminal.metainfo.xml.in:59 data/terminal.metainfo.xml.in:76
+#: data/terminal.metainfo.xml.in:97 data/terminal.metainfo.xml.in:122
+#: data/terminal.metainfo.xml.in:137 data/terminal.metainfo.xml.in:149
+#: data/terminal.metainfo.xml.in:168 data/terminal.metainfo.xml.in:186
+#: data/terminal.metainfo.xml.in:199
+msgid "Other updates:"
+msgstr ""
+
+#: data/terminal.metainfo.xml.in:61 data/terminal.metainfo.xml.in:78
+#: data/terminal.metainfo.xml.in:103 data/terminal.metainfo.xml.in:125
+#: data/terminal.metainfo.xml.in:139 data/terminal.metainfo.xml.in:151
+#: data/terminal.metainfo.xml.in:171 data/terminal.metainfo.xml.in:188
+#: data/terminal.metainfo.xml.in:203
+msgid "Translation updates"
+msgstr ""
+
+#: data/terminal.metainfo.xml.in:71 data/terminal.metainfo.xml.in:92
+#: data/terminal.metainfo.xml.in:163
 msgid "New features:"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:61
+#: data/terminal.metainfo.xml.in:73
 msgid ""
 "Pressing Alt + 0 or holding Alt down now shows the tab number in the tab "
 "labels"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:62
+#: data/terminal.metainfo.xml.in:74
 msgid "Foreground processes can now request attention using a DBus method"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:64 data/terminal.metainfo.xml.in:82
-#: data/terminal.metainfo.xml.in:107 data/terminal.metainfo.xml.in:122
-#: data/terminal.metainfo.xml.in:134 data/terminal.metainfo.xml.in:153
-#: data/terminal.metainfo.xml.in:171 data/terminal.metainfo.xml.in:184
-msgid "Other updates:"
-msgstr ""
-
-#: data/terminal.metainfo.xml.in:66 data/terminal.metainfo.xml.in:88
-#: data/terminal.metainfo.xml.in:110 data/terminal.metainfo.xml.in:124
-#: data/terminal.metainfo.xml.in:136 data/terminal.metainfo.xml.in:156
-#: data/terminal.metainfo.xml.in:173 data/terminal.metainfo.xml.in:188
-msgid "Translation updates"
-msgstr ""
-
-#: data/terminal.metainfo.xml.in:79
+#: data/terminal.metainfo.xml.in:94
 msgid "Ctrl + BackSpace can now be used delete words"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:80
+#: data/terminal.metainfo.xml.in:95
 msgid "Ctrl + Click is now required to open a link"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:84
+#: data/terminal.metainfo.xml.in:99
 msgid "Update code and packaging for Gtk4"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:85
+#: data/terminal.metainfo.xml.in:100
 msgid "Flatter styles"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:86
+#: data/terminal.metainfo.xml.in:101
 msgid "Tab bar now in window drag area"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:87
+#: data/terminal.metainfo.xml.in:102
 msgid "Smart copy no longer deselects"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:109
+#: data/terminal.metainfo.xml.in:124
 msgid ""
 "The option to hide the tabbar when there is only one tab is now exposed and "
 "honored"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:150
+#: data/terminal.metainfo.xml.in:165
 msgid ""
 "A warning is now given if a pasted command has an option that skips "
 "confirmations"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:151
+#: data/terminal.metainfo.xml.in:166
 msgid ""
 "When a foreground process is launched, the tab label changes to the name of "
 "that process"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:155
+#: data/terminal.metainfo.xml.in:170
 msgid "Exiting the shell in a tab now closes that tab"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:186
+#: data/terminal.metainfo.xml.in:201
 msgid "Stop window size increasing when opened"
 msgstr ""
 
-#: data/terminal.metainfo.xml.in:187
+#: data/terminal.metainfo.xml.in:202
 msgid "Change hotkeys for Reset and Clear Screen actions"
 msgstr ""
 

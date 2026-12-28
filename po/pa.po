@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2021-07-28 03:24+0000\n"
 "Last-Translator: elSolus <tumbleweed@tuta.io>\n"
 "Language-Team: Punjabi <https://l10n.elementary.io/projects/terminal/"
@@ -70,45 +70,45 @@ msgstr "ਅਮਲ ਮੁਕੰਮਲ ਹੋਇਆ"
 msgid "Process exited with errors"
 msgstr "ਅਮਲ ਖ਼ਰਾਬੀਆਂ ਸਮੇਤ ਬੰਦ ਹੋਇਆ"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr ""
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "ਲੱਭੋ…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 #, fuzzy
 #| msgid "New Tab"
 msgid "New Tab…"
 msgstr "ਨਵੀਂ ਟੈਬ"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "ਸੈਟਿੰਗਾਂ"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "ਕੀ ਤੁਸੀਂ ਵਾਕਿਆ ਹੀ ਇਸ ਟੈਬ ਨੂੰ ਬੰਦ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "ਟੈਬ ਬੰਦ ਕਰੋ"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "ਲੱਭਣ-ਪੱਟੀ ਲੁਕਾਓ"
 
@@ -413,7 +413,7 @@ msgstr "ਕੀ ਤੁਸੀਂ ਵਾਕਿਆ ਹੀ ਟਰਮੀਨਲ ਬੰ�
 msgid "Are you sure you want to reload this tab?"
 msgstr "ਕੀ ਤੁਸੀਂ ਵਾਕਿਆ ਹੀ ਇਸ ਟੈਬ ਨੂੰ ਦੁਬਾਰਾ ਲੋਡ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "ਦੁਬਾਰਾ ਲੋਡ ਕਰੋ"
 
@@ -427,27 +427,27 @@ msgstr "ਨਵੀਂ ਟੈਬ"
 msgid "Closed Tabs"
 msgstr "ਟੈਬ ਬੰਦ ਕਰੋ"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close Other Tabs"
 msgstr "ਟੈਬ ਬੰਦ ਕਰੋ"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "ਟੈਬ ਬੰਦ ਕਰੋ"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 #, fuzzy
 #| msgid "Open a new terminal window"
 msgid "Open in New Window"
 msgstr "ਇੱਕ ਨਵੀਂ ਟਰਮੀਨਲ ਵਿੰਡੋ ਖੋਲ੍ਹੋ"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 #, fuzzy
 #| msgid "Duplicate"
 msgid "Duplicate Tab"

@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -56,41 +56,41 @@ msgstr ""
 msgid "Process exited with errors"
 msgstr ""
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr ""
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr ""
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 msgid "New Tab…"
 msgstr ""
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr ""
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr ""
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 msgid "Close tab"
 msgstr ""
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr ""
 
@@ -378,7 +378,7 @@ msgstr ""
 msgid "Are you sure you want to reload this tab?"
 msgstr ""
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr ""
 
@@ -390,23 +390,23 @@ msgstr ""
 msgid "Closed Tabs"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr ""
 

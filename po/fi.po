@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2026-03-22 15:55+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://l10n.elementaryos.org/projects/terminal/"
@@ -70,42 +70,42 @@ msgstr "Prosessi suoritettu"
 msgid "Process exited with errors"
 msgstr "Prosessi sulkeutui virheiden kera"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 msgid "Exit FullScreen"
 msgstr "Poistu koko näytön tilasta"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "Etsi…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 msgid "New Tab…"
 msgstr "Uusi välilehti…"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "Asetukset"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "Haluatko varmasti sulkea tämän välilehden?"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 msgid "Close tab"
 msgstr "Sulje välilehti"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 "Haluatko varmasti sulkea kaikki edustaprosessit ennen ikkunan sulkemista?"
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr "Sulje ikkuna"
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "Piilota hakupalkki"
 
@@ -400,7 +400,7 @@ msgstr "Haluatko varmasti nollata päätteen?"
 msgid "Are you sure you want to reload this tab?"
 msgstr "Haluatko varmasti ladata tämän välilehden uudelleen?"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "Lataa uudelleen"
 
@@ -412,23 +412,23 @@ msgstr "Uusi välilehti"
 msgid "Closed Tabs"
 msgstr "Suljetut välilehdet"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr "Sulje välilehdet tästä oikealle"
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 msgid "Close Other Tabs"
 msgstr "Sulje muut välilehdet"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "Sulje välilehti"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 msgid "Open in New Window"
 msgstr "Avaa uudessa ikkunassa"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 msgid "Duplicate Tab"
 msgstr "Tee kaksoiskappale välilehdestä"
 

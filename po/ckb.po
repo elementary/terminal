@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2022-09-21 21:57+0000\n"
 "Last-Translator: Aga Ismael <agaesmaeel@gmail.com>\n"
 "Language-Team: Kurdish (Central) <https://l10n.elementary.io/projects/"
@@ -79,47 +79,47 @@ msgstr "پڕۆسەکە کۆتایی هات"
 msgid "Process exited with errors"
 msgstr "پڕۆسەکە بە کۆمەڵێک کێشەوە کۆتایی هات"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 #, fuzzy
 #| msgid "Fullscreen"
 msgid "Exit FullScreen"
 msgstr "ته‌واوی تێکست"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "دۆزینەوە…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 #, fuzzy
 #| msgid "New Tab"
 msgid "New Tab…"
 msgstr "تابی تازە"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "ڕێکخستنەکان"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "دڵنیای لە داخستنی ئەم تابە؟"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "داخستنی تاب"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "شاردنەوەی شریتی دۆزینەوە"
 
@@ -422,7 +422,7 @@ msgstr "دڵنیای لە داخستنی تێرمیناڵ؟"
 msgid "Are you sure you want to reload this tab?"
 msgstr "دڵنیای لەنوێ کردنەوەی ئەم تابە؟"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "نوێکردنەوە"
 
@@ -436,27 +436,27 @@ msgstr "تابی تازە"
 msgid "Closed Tabs"
 msgstr "داخستنی تاب"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close Other Tabs"
 msgstr "داخستنی تاب"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "داخستنی تاب"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 #, fuzzy
 #| msgid "New Window"
 msgid "Open in New Window"
 msgstr "پەنجەرەیەکی نوێ"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 #, fuzzy
 #| msgid "Duplicate"
 msgid "Duplicate Tab"

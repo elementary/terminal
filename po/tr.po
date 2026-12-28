@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-terminal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-05 14:37+0000\n"
+"POT-Creation-Date: 2026-12-08 20:44+0000\n"
 "PO-Revision-Date: 2022-10-17 14:57+0000\n"
 "Last-Translator: Özgür Baskin <queeup@zoho.com>\n"
 "Language-Team: Turkish <https://l10n.elementary.io/projects/terminal/"
@@ -79,47 +79,47 @@ msgstr "İşlem tamamlandı"
 msgid "Process exited with errors"
 msgstr "İşlem hata ile sonlandı"
 
-#: src/MainWindow.vala:187
+#: src/MainWindow.vala:114
 #, fuzzy
 #| msgid "Fullscreen"
 msgid "Exit FullScreen"
 msgstr "Tam Ekran"
 
-#: src/MainWindow.vala:196 src/MainWindow.vala:643
+#: src/MainWindow.vala:123 src/MainWindow.vala:601
 msgid "Find…"
 msgstr "Bul…"
 
-#: src/MainWindow.vala:202
+#: src/MainWindow.vala:129
 #, fuzzy
 #| msgid "New Tab"
 msgid "New Tab…"
 msgstr "Yeni Sekme"
 
-#: src/MainWindow.vala:214
+#: src/MainWindow.vala:141
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: src/MainWindow.vala:259
+#: src/MainWindow.vala:186
 msgid "Are you sure you want to close this tab?"
 msgstr "Bu sekmeyi kapatmak istediğinizden emin misiniz?"
 
-#: src/MainWindow.vala:260
+#: src/MainWindow.vala:187
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "Sekmeyi Kapat"
 
-#: src/MainWindow.vala:502
+#: src/MainWindow.vala:460
 msgid ""
 "Are you sure you want to close all foreground processes before closing the "
 "window?"
 msgstr ""
 
-#: src/MainWindow.vala:503
+#: src/MainWindow.vala:461
 msgid "Close window"
 msgstr ""
 
-#: src/MainWindow.vala:633
+#: src/MainWindow.vala:591
 msgid "Hide find bar"
 msgstr "Bul çubuğunu gizle"
 
@@ -423,7 +423,7 @@ msgstr "Terminal'den çıkmak istediğinize emin misiniz?"
 msgid "Are you sure you want to reload this tab?"
 msgstr "Bu sekmeyi yeniden yüklemek istediğinizden emin misiniz?"
 
-#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:439
+#: src/Widgets/TerminalWidget.vala:675 src/Widgets/TerminalView.vala:474
 msgid "Reload"
 msgstr "Yeniden Yükle"
 
@@ -437,27 +437,27 @@ msgstr "Yeni Sekme"
 msgid "Closed Tabs"
 msgstr "Sekmeyi Kapat"
 
-#: src/Widgets/TerminalView.vala:430
+#: src/Widgets/TerminalView.vala:465
 msgid "Close Tabs to the Right"
 msgstr ""
 
-#: src/Widgets/TerminalView.vala:431
+#: src/Widgets/TerminalView.vala:466
 #, fuzzy
 #| msgid "Close Tab"
 msgid "Close Other Tabs"
 msgstr "Sekmeyi Kapat"
 
-#: src/Widgets/TerminalView.vala:432
+#: src/Widgets/TerminalView.vala:467
 msgid "Close Tab"
 msgstr "Sekmeyi Kapat"
 
-#: src/Widgets/TerminalView.vala:435
+#: src/Widgets/TerminalView.vala:470
 #, fuzzy
 #| msgid "New Window"
 msgid "Open in New Window"
 msgstr "Yeni Pencere"
 
-#: src/Widgets/TerminalView.vala:436
+#: src/Widgets/TerminalView.vala:471
 #, fuzzy
 #| msgid "Duplicate"
 msgid "Duplicate Tab"
