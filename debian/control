@@ -20,8 +20,8 @@ Homepage: https://github.com/elementary/terminal
 Package: io.elementary.terminal
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
-Breaks: pantheon-terminal
-Replaces: pantheon-terminal
+Breaks: pantheon-terminal (<< 6.0.0~)
+Replaces: pantheon-terminal (<< 6.0.0~)
 Provides: x-terminal-emulator
 Description: Modern terminal from elementary
  elementary Terminal is a beautiful and simple terminal emulator.
