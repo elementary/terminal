@@ -14,19 +14,19 @@ io.elementary.terminal (7.2.0) jammy; urgency=medium
 
   * Release v7.2.0 (#935)
 
- -- elementary, Inc. <builds@elementary.io>  Sun, 16 Nov 2025 09:06:28 +0000
+ -- elementary <builds@elementary.io>  Sun, 16 Nov 2025 09:06:28 +0000
 
 io.elementary.terminal (7.1.2) jammy; urgency=medium
 
   * Release  7.1.2 (#918)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 23 Sep 2025 16:30:27 +0000
+ -- elementary <builds@elementary.io>  Tue, 23 Sep 2025 16:30:27 +0000
 
 io.elementary.terminal (7.1.1) jammy; urgency=medium
 
   * Release version 7.1.1 (#905)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 22 Aug 2025 14:49:20 +0000
+ -- elementary <builds@elementary.io>  Fri, 22 Aug 2025 14:49:20 +0000
 
 io.elementary.terminal (7.1.0) jammy; urgency=medium
 
@@ -38,19 +38,19 @@ io.elementary.terminal (7.0.0) jammy; urgency=medium
 
   * Release 7.0.0 (#856)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 13 Feb 2025 20:53:08 +0000
+ -- elementary <builds@elementary.io>  Thu, 13 Feb 2025 20:53:08 +0000
 
 io.elementary.terminal (6.3.1) jammy; urgency=medium
 
   * Release version 6.3.1 (#844)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 08 Jan 2025 11:21:56 +0000
+ -- elementary <builds@elementary.io>  Wed, 08 Jan 2025 11:21:56 +0000
 
 io.elementary.terminal (6.3.0) jammy; urgency=medium
 
   * Release 6.3.0 (#805)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 11 Dec 2024 10:03:37 +0000
+ -- elementary <builds@elementary.io>  Wed, 11 Dec 2024 10:03:37 +0000
 
 io.elementary.terminal (6.2.0) jammy; urgency=medium
 
@@ -76,7 +76,7 @@ io.elementary.terminal (6.1.1) bionic; urgency=medium
   * Use fc to get previous command (#690)
   * build: Drop unused ubuntu-bionic-patched-vte option (#679)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 27 Oct 2022 16:49:10 +0000
+ -- elementary <builds@elementary.io>  Thu, 27 Oct 2022 16:49:10 +0000
 
 io.elementary.terminal (6.1.0) bionic; urgency=medium
 
@@ -98,7 +98,7 @@ io.elementary.terminal (6.1.0) bionic; urgency=medium
   * Perpetuate custom theme (#663)
   * Simplify handling of themes (#661)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 12 Aug 2022 09:54:56 +0000
+ -- elementary <builds@elementary.io>  Fri, 12 Aug 2022 09:54:56 +0000
 
 io.elementary.terminal (6.0.2) bionic; urgency=medium
 
@@ -111,7 +111,7 @@ io.elementary.terminal (6.0.2) bionic; urgency=medium
     (#650)
   * Meson: remove positional arguments from i18n.merge_file (#649)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 18 May 2022 04:45:55 +0000
+ -- elementary <builds@elementary.io>  Wed, 18 May 2022 04:45:55 +0000
 
 io.elementary.terminal (6.0.1) bionic; urgency=medium
 
@@ -123,7 +123,7 @@ io.elementary.terminal (6.0.1) bionic; urgency=medium
   * Use locale independent conversion for zoom (#615)
   * l10n: Correctly setup the locales (#611)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 13 Dec 2021 18:32:48 +0000
+ -- elementary <builds@elementary.io>  Mon, 13 Dec 2021 18:32:48 +0000
 
 io.elementary.terminal (6.0.0) bionic; urgency=medium
 
@@ -177,7 +177,7 @@ io.elementary.terminal (6.0.0) bionic; urgency=medium
     required. (#512)
   * Implement version flag (#438)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 15 Jul 2021 21:31:48 +0000
+ -- elementary <builds@elementary.io>  Thu, 15 Jul 2021 21:31:48 +0000
 
 io.elementary.terminal (5.5.1) bionic; urgency=medium
 
